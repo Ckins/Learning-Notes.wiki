@@ -1,4 +1,4 @@
-*** Welcome to the Learning-Notes wiki! ***  
+*** Welcome to the Learning-Notes wiki!  
 
 
 
