@@ -9,3 +9,8 @@ amd64 is also known as x86_64, x64, Intel 64, referring to the 64-bit version of
 * debian, uses dpkg tool and .deb packages.
 * red hat, uses rpm packages and yum tool.
 * others, like arch - packman.
+
+## Open source license
+* strict - AGPL, CPAL, OSL
+* cautious - GPL, LGPL
+* feel free - BSD, MIT, Apache 2.0, Zlib, CDDL
