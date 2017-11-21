@@ -25,3 +25,7 @@ cat /etc/passwd
 ## python2 and python3
 python2 uses ascii as default encoding,
 python3 uses unicode and avoid encoding problems.
+
+## compress and extract
+tar –czf jpg.tar.gz *.jpg
+tar -xf jpg.tar.gz
