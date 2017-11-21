@@ -14,3 +14,14 @@ amd64 is also known as x86_64, x64, Intel 64, referring to the 64-bit version of
 * strict - AGPL, CPAL, OSL
 * cautious - GPL, LGPL
 * feel free - BSD, MIT, Apache 2.0, Zlib, CDDL
+
+## centos
+### check version
+cat /etc/redhat-release
+### check users
+cat /etc/passwd
+
+
+## python2 and python3
+python2 uses ascii as default encoding,
+python3 uses unicode and avoid encoding problems.
